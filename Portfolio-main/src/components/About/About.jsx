@@ -1,7 +1,7 @@
 // import React from 'react';
 import ReactTypingEffect from 'react-typing-effect';
 import Tilt from 'react-parallax-tilt';
-import profileImage from '../../assets/profile2.png';
+import profileImage from '../../assets/work_logo/Aditi Photo.png';
 
 const About = () => {
   return (
@@ -18,7 +18,7 @@ const About = () => {
           </h1>
           {/* Name */}
           <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-4 leading-tight">
-            Shikhar Pandey
+            ADITI MITTAL
           </h2>
           {/* Skills Heading with Typing Effect */}
           <h3 className="text-xl sm:text-2xl md:text-3xl font-semibold mb-4 text-[#8245ec] leading-tight">
@@ -41,15 +41,15 @@ const About = () => {
           </h3>
           {/* About Me Paragraph */}
           <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 mt-8 leading-relaxed">
-            I am a full-stack developer with over 1 year of experience in
-            building scalable web applications. Skilled in both front-end and
-            back-end development, I specialize in the MERN stack and other
-            modern technologies to create seamless user experiences and
-            efficient solutions.
+            I am a 3rd year BTech CSIT student passionate about web development
+            and core computer science. I am currently learning front-end development
+            with JavaScript and React, and plan to learn back-end technologies to grow
+            into a full-stack developer. Along with development, I am preparing for GATE
+            to build strong fundamentals and problem-solving skills.
           </p>
           {/* Resume Button */}
           <a
-            href="https://drive.google.com/file/d/11cDC6N2ikxFW3vy7cVy15QaHSs_M8E3o/view?usp=sharing"
+            href="https://drive.google.com/file/d/163kb5re4tUoNOIwAHTDCyzE74_X3rF-C/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105"
@@ -60,7 +60,7 @@ const About = () => {
           >
             DOWNLOAD CV
           </a>
-          
+
         </div>
         {/* Right Side */}
         <div className="md:w-1/2 flex justify-center md:justify-end">
@@ -75,7 +75,7 @@ const About = () => {
           >
             <img
               src={profileImage}
-              alt="Shikhar Pandey"
+              alt="Aditi Mittal"
               className="w-full h-full rounded-full object-cover drop-shadow-[0_10px_20px_rgba(130,69,236,0.5)]"
             />
           </Tilt>

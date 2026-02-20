@@ -1,5 +1,5 @@
 // import React from "react";
-import { FaGithub, FaLinkedin} from "react-icons/fa";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 const Footer = () => {
   // Smooth scroll function
@@ -39,11 +39,11 @@ const Footer = () => {
         <div className="flex flex-wrap justify-center space-x-4 mt-6">
           {[
             // { icon: <FaFacebook />, link: "https://www.facebook.com/tarun.kaushik.3511041/" },
-            { icon: <FaGithub />, link: "https://github.com/ShikharPandey123" },
-            { icon: <FaLinkedin />, link: "https://www.linkedin.com/in/shikhar-pandey-270545230" },
-            // { icon: <FaInstagram />, link: "https://www.instagram.com/coding_.master/" },
-            // { icon: <FaYoutube />, link: "https://www.youtube.com/codingmasteryt" },
-            
+            { icon: <FaGithub />, link: "https://github.com/AditiMittal-05" },
+            { icon: <FaLinkedin />, link: "https://www.linkedin.com/in/aditi-mittal-87108b326/" },
+            //{ icon: <FaLeetCode />, link: "https://leetcode.com/u/ADITI_MITTAL_05/" },
+            //{ icon: <FaYoutube />, link: "https://www.youtube.com/codingmasteryt" },
+
           ].map((item, index) => (
             <a
               key={index}
